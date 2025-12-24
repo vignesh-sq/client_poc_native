@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">client_poc_native</string>
+    <string name="send_token">Send token</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AppCompat theme for MainActivity (AppCompatActivity) -->
+    <style name="Theme.Client_poc_native" parent="Theme.AppCompat.Light.NoActionBar" />
+    
+    <!-- LaunchTheme for FlutterActivity -->
+    <style name="LaunchTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+</resources>
